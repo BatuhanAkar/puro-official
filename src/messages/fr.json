@@ -1,0 +1,123 @@
+{
+  "About": {
+    "title": "Pourquoi PURO ?",
+    "story": "Dans le monde complexe de la nutrition, nous recherchons le « pur ». Notre nom s'inspire du latin « Purus », du français « Pur » et de notre philosophie mondiale « Pure Only » (Pur-O).",
+    "mission": "Nous sommes là pour vous garantir la forme la plus propre et la plus pure de tout ce qui se trouve dans votre assiette. Laissez-nous le soin de lire les étiquettes complexes, et consommez en toute confiance."
+  },
+  "Nav": {
+    "features": "Fonctionnalités",
+    "howItWorks": "Comment ça marche",
+    "whypuro": "Pourquoi PURO",
+    "testimonials": "Témoignages",
+    "download": "Télécharger",
+    "launchApp": "Lancer l'App"
+  },
+  "Hero": {
+    "badge": "Votre Gardien de Santé",
+    "motto": "PUR-O: Pure Only — Uniquement du Contenu Pur",
+    "title": "Scannez vos produits,",
+    "titleAccent": "Vivez sereinement",
+    "description": "Identifiez instantanément les produits sans gluten, sans lactose, végétaliens et sans sucre grâce à un simple scan. Votre guide diététique personnel est ici !",
+    "tryNow": "Essayer maintenant - Gratuit",
+    "downloadApp": "Télécharger l'application",
+    "stats": {
+      "productCount": "3Millions+",
+      "products": "Produits",
+      "users": "Utilisateurs",
+      "rating": "Note"
+    },
+    "appPreview": {
+      "safeStatus": "✓ Vous êtes en sécurité",
+      "scanButton": "Scanner le code",
+      "preferences": "Vos préférences",
+      "glutenFree": "Sans Gluten",
+      "lactoseFree": "Sans Lactose",
+      "recentScans": "Scans récents",
+      "safe": "Sûr",
+      "risky": "Risqué",
+      "riceCrackers": "Galettes de riz",
+      "trailMix": "Mélange apéritif"
+    }
+  },
+  "Features": {
+    "title": "Des fonctionnalités puissantes pour votre sécurité",
+    "subtitle": "Tout ce dont vous avez besoin pour faire des choix alimentaires éclairés, instantanément.",
+    "items": {
+      "scan_title": "Scan de code-barres instantané",
+      "scan_desc": "Scannez simplement le code-barres d'un produit pour voir s'il est sûr pour vos besoins. Rapide, précis et fiable.",
+      "alerts_title": "Alertes de sécurité intelligentes",
+      "alerts_desc": "Résultats avec codes couleurs clairs : Vert pour sûr, jaune pour risque de contamination, rouge pour interdit.",
+      "filters_title": "Filtres diététiques multiples",
+      "filters_desc": "Suivez les exigences sans gluten, sans lactose, végétalien et sans sucre dans une seule application.",
+      "history_title": "Suivi de l'historique",
+      "history_desc": "Gardez une trace de tous vos produits scannés avec horodatage pour une consultation facile ultérieure.",
+      "offline_title": "Mode hors ligne prêt",
+      "offline_desc": "Accédez à votre historique de scan et à vos préférences même sans connexion Internet.",
+      "ingredients_title": "Liste d'ingrédients détaillée",
+      "ingredients_desc": "Consultez la composition complète avec des avertissements clairs sur les allergènes et substances interdites."
+    }
+  },
+  "HowItWorks": {
+    "title": "Comment ça marche",
+    "subtitle": "Trois étapes simples pour des achats plus sûrs",
+    "steps": {
+      "step1_title": "Scanner le produit",
+      "step1_desc": "Ouvrez l'application et pointez votre caméra vers le code-barres. Notre scanner fonctionne instantanément, même en basse lumière.",
+      "step2_title": "Obtenir les résultats",
+      "step2_desc": "Voyez instantanément si le produit est sûr, risqué ou interdit selon vos préférences et allergies.",
+      "step3_title": "Acheter en toute confiance",
+      "step3_desc": "Prenez des décisions éclairées grâce aux listes d'ingrédients détaillées et aux recommandations personnalisées."
+    }
+  },
+  "Testimonials": {
+    "title": "Aimé par des milliers d'utilisateurs",
+    "subtitle": "Découvrez ce que nos utilisateurs disent de PURO",
+    "reviews": {
+      "sarah": {
+        "name": "Sarah",
+        "text": "Cette application m'a sauvé la vie ! En tant que coeliaque, je peux enfin faire mes courses sereinement. Le scan est incroyablement précis.",
+        "role": "Combattante Coeliaque"
+      },
+      "michael": {
+        "name": "Michael",
+        "text": "Enfin une application qui comprend mes besoins multiples ! Je suis végétalien et sans gluten, et l'app gère les deux parfaitement.",
+        "role": "Défenseur Végétalien"
+      },
+      "emma": {
+        "name": "Emma",
+        "text": "L'interface est si intuitive ! Même ma mère, qui n'est pas technophile, l'utilise sans problème. Les codes couleurs facilitent vraiment le choix.",
+        "role": "Passionnée de Santé"
+      }
+    }
+  },
+  "Download": {
+    "title": "Prêt à commencer vos achats en toute sécurité ?",
+    "subtitle": "Rejoignez des milliers d'utilisateurs qui font confiance à PURO. Téléchargez l'application et scannez votre premier produit !",
+    "appStore": "Télécharger dans l'App Store",
+    "googlePlay": "Disponible sur Google Play",
+    "webVersion": "Ou essayer la version Web maintenant",
+    "downloadPrefix": "Télécharger sur :",
+    "getItOn": "Disponible sur :"
+  },
+  "Footer": {
+    "description": "Votre compagnon de confiance pour des choix alimentaires sûrs et éclairés.",
+    "product": "Produit",
+    "company": "Société",
+    "legal": "Juridique",
+    "links": {
+      "features": "Fonctionnalités",
+      "howItWorks": "Comment ça marche",
+      "tryNow": "Essayer",
+      "download": "Télécharger",
+      "about": "À propos",
+      "contact": "Contact",
+      "blog": "Blog",
+      "careers": "Carrières",
+      "privacy": "Confidentialité",
+      "terms": "Conditions d'utilisation",
+      "cookie": "Politique de cookies",
+      "disclaimer": "Clause de non-responsabilité"
+    },
+    "rights": "© 2026 Glutensizim. Tous droits réservés."
+  }
+}

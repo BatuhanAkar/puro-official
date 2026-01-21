@@ -1,0 +1,124 @@
+{
+  "About": {
+    "title": "Neden PURO?",
+    "story": "Gıdaların karmaşık dünyasında 'saf' olanın peşindeyiz. İsmimizi Latince 'Purus' (Arı), Fransızca 'Pur' (Saf) ve küresel 'Pure Only' (Sadece Saf) felsefemizden alıyoruz.",
+    "mission": "Tabağınıza giren her şeyin en temiz ve saf halini görmeniz için buradayız. Karmaşık etiketleri okumayı bize bırakın, siz sadece güvenle tüketin."
+  },
+  "Nav": {
+    "features": "Özellikler",
+    "howItWorks":"Nasıl Çalışır",
+    "whypuro": "Neden PURO",
+    "testimonials": "Referanslar",
+    "download":"İndir",
+    "launchApp": "Uygulamayı Aç"
+  }, 
+  "Hero": {
+    "badge": "Sağlık Koruyucunuz",
+    "motto": "PUR-O: Pure Only — Sadece Saf İçerik",
+    "title": "Ürünleri Tara,",
+    "titleAccent": "Güvenle Yaşa",
+    "description": "Basit bir barkod taramasıyla glutensiz, laktozsuz, vegan ve şekersiz ürünleri anında belirleyin. Kişisel beslenme rehberiniz burada!",
+    "tryNow": "Hemen Dene - Ücretsiz",
+    "downloadApp": "Uygulamayı İndir",
+    "stats": {
+      "productCount": "3Milyon+",
+      "products": "Ürün",
+      "users": "Kullanıcı",
+      "rating": "Puan"
+    },
+    "appPreview": {
+      "safeStatus": "✓ Bugün güvendesiniz",
+      "scanButton": "Barkod Tara",
+      "preferences": "Tercihleriniz",
+      "glutenFree": "Glutensiz",
+      "lactoseFree": "Laktozsuz",
+      "recentScans": "Son Taramalar",
+      "safe": "Güvenli",
+      "risky": "Riskli",
+      "riceCrackers": "Pirinç Patlağı",
+      "trailMix": "Kokteyl Kuruyemiş"
+    }
+  },
+  "Features": {
+    "title": "Güvenliğiniz İçin Güçlü Özellikler",
+    "subtitle": "Bilinçli beslenme seçimleri yapmanız için ihtiyacınız olan her şey anında yanınızda.",
+    "items": {
+        "scan_title": "Anında Barkod Tarama",
+        "scan_desc": "Diyet ihtiyaçlarınıza uygun olup olmadığını görmek için herhangi bir ürün barkodunu tarayın. Hızlı ve güvenilir.",
+        "alerts_title": "Akıllı Güvenlik Uyarıları",
+        "alerts_desc": "Net renk kodlu sonuçlar: Güvenli için yeşil, riskli çapraz bulaşma için sarı, yasaklı ürünler için kırmızı.",
+        "filters_title": "Çoklu Diyet Filtreleri",
+        "filters_desc": "Glutensiz, laktozsuz, vegan ve şekersiz gereksinimleri tek bir uygulamada takip edin.",
+        "history_title": "Tarama Geçmişi Takibi",
+        "history_desc": "Daha sonra kolayca başvurmak için taradığınız tüm ürünlerin geçmişini kayıt altında tutun.",
+        "offline_title": "Çevrimdışı Mod",
+        "offline_desc": "İnternet bağlantınız olmasa bile tarama geçmişinize ve tercihlerinize erişin.",
+        "ingredients_title": "Detaylı İçerik Listesi",
+        "ingredients_desc": "Alerjenler ve yasaklı maddeler hakkında net uyarılar içeren eksiksiz içerik dökümlerini görüntüleyin."
+        
+    }
+  },
+  "HowItWorks": {
+    "title": "Nasıl Çalışır?",
+    "subtitle": "Daha güvenli alışveriş için üç basit adım",
+    "steps": {
+        "step1_title": "Ürünü Tara",
+        "step1_desc": "Uygulamayı açın ve kameranızı barkoda doğrultun. Tarayıcımız düşük ışıkta bile anında çalışır.",
+        "step2_title": "Sonuçları Al",
+        "step2_desc": "Diyet tercihlerinize ve alerjilerinize göre ürünün güvenli mi yoksa yasaklı mı olduğunu anında görün.",
+        "step3_title": "Güvenle Alışveriş Yap",
+        "step3_desc": "Detaylı içerik listeleri ve kişiselleştirilmiş sağlık önerileriyle bilinçli kararlar verin."
+    }
+  },
+  "Testimonials": {
+    "title": "Binlerce Kişi Tarafından Sevildi",
+    "subtitle": "Kullanıcılarımızın PURO hakkında neler söylediğine göz atın",
+    "reviews": {
+        "sarah": {
+        "name": "Sarah",
+        "text": "Bu uygulama hayat kurtarıcı! Çölyak hastası olarak artık güvenle alışveriş yapabiliyorum. Tarama özelliği inanılmaz derecede doğru.",
+        "role": "Çölyak Savaşçısı"
+        },
+        "michael": {
+        "name": "Michael",
+        "text": "Sonunda birden fazla diyet ihtiyacını anlayan bir uygulama! Hem veganım hem glutensiz besleniyorum, uygulama ikisini de mükemmel yönetiyor.",
+        "role": "Vegan Savunucusu"
+        },
+        "emma": {
+        "name": "Emma",
+        "text": "Arayüz çok sezgisel! Teknolojiyle arası pek iyi olmayan annem bile sorunsuz kullanıyor. Renk kodlu sonuçlar karar vermeyi çok kolaylaştırıyor.",
+        "role": "Sağlık Meraklısı"
+        }
+    }
+  },
+  "Download": {
+    "title": "Güvenli Alışveriş Yolculuğuna Hazır mısınız?",
+    "subtitle": "Beslenme güvenliği için PURO'ya güvenen binlerce kullanıcıya katılın. Hemen indirin ve ilk ürününüzü tarayın!",
+    "appStore": "App Store'dan İndirin",
+    "googlePlay": "Google Play'den Alın",
+    "webVersion": "Veya Web Sürümünü Deneyin",
+    "downloadPrefix": "Şuradan indirin:",
+    "getItOn": "Şuradan alın:"
+  },
+  "Footer": {
+    "description": "Güvenli ve bilinçli beslenme seçimleri için güvenilir yol arkadaşınız.",
+    "product": "Ürün",
+    "company": "Kurumsal",
+    "legal": "Yasal",
+    "links": {
+      "features": "Özellikler",
+      "howItWorks": "Nasıl Çalışır",
+      "tryNow": "Hemen Dene",
+      "download": "İndir",
+      "about": "Hakkımızda",
+      "contact": "İletişim",
+      "blog": "Blog",
+      "careers": "Kariyer",
+      "privacy": "Gizlilik Politikası",
+      "terms": "Kullanım Şartları",
+      "cookie": "Çerez Politikası",
+      "disclaimer": "Feragatname"
+    },
+    "rights": "© 2026 Glutensizim. Tüm hakları saklıdır."
+  }
+}

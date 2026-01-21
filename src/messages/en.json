@@ -1,0 +1,123 @@
+{
+  "About": {
+    "title": "Why PURO?",
+    "story": "In the complex world of nutrition, we seek the 'pure'. Our name is inspired by the Latin 'Purus', the French 'Pur', and our global 'Pure Only' (Pur-O) philosophy.",
+    "mission": "We are here to ensure you see the cleanest and purest form of everything that goes onto your plate. Leave the complex labels to us, consume with confidence."
+  },
+  "Nav": {
+    "features": "Features",
+    "howItWorks": "How It Works",
+    "whypuro": "Why PURO",
+    "testimonials": "Testimonials",
+    "download": "Download",
+    "launchApp": "Launch App"
+  },
+  "Hero": {
+    "badge": "Your Health Guardian",
+    "title": "Scan Products,",
+    "motto": "PUR-O: Pure Only",
+    "titleAccent": "Live Safely",
+    "description": "Instantly identify gluten-free, lactose-free, vegan, and sugar-free products with a simple barcode scan. Your personal dietary guardian is here!",
+    "tryNow": "Try Now - It's Free",
+    "downloadApp": "Download App",
+    "stats": {
+      "productCount": "3Million+",
+      "products": "Products",
+      "users": "Users",
+      "rating": "Rating"
+    },
+    "appPreview": {
+      "safeStatus": "✓ You are safe today",
+      "scanButton": "Scan Barcode",
+      "preferences": "Your Preferences",
+      "glutenFree": "Gluten-Free",
+      "lactoseFree": "Lactose-Free",
+      "recentScans": "Recent Scans",
+      "safe": "Safe",
+      "risky": "Risky",
+      "riceCrackers": "Rice Crackers",
+      "trailMix": "Trail Mix"
+    }
+  },
+  "Features": {
+    "title": "Powerful Features for Your Safety",
+    "subtitle": "Everything you need to make informed dietary choices, instantly.",
+    "items": {
+      "scan_title": "Instant Barcode Scanning",
+      "scan_desc": "Simply scan any product barcode to instantly see if it's safe for your dietary needs. Fast, accurate, and reliable.",
+      "alerts_title": "Smart Safety Alerts",
+      "alerts_desc": "Get clear color-coded results: Green for safe, yellow for risky cross-contamination, red for prohibited items.",
+      "filters_title": "Multiple Dietary Filters",
+      "filters_desc": "Track gluten-free, lactose-free, vegan, and sugar-free requirements all in one app. Customize for your needs.",
+      "history_title": "Scan History Tracking",
+      "history_desc": "Keep track of all your scanned products with timestamps and status history for easy reference later.",
+      "offline_title": "Offline Mode Ready",
+      "offline_desc": "Access your scan history and preferences even without internet connection. Always ready when you need it.",
+      "ingredients_title": "Detailed Ingredient Lists",
+      "ingredients_desc": "View complete ingredient breakdowns with clear warnings about allergens and prohibited substances."
+    }
+  },
+  "HowItWorks": {
+    "title": "How It Works",
+    "subtitle": "Three simple steps to safer shopping",
+    "steps": {
+      "step1_title": "Scan Product",
+      "step1_desc": "Open the app and point your camera at any product barcode. Our scanner works instantly, even in low light.",
+      "step2_title": "Get Results",
+      "step2_desc": "Instantly see if the product is safe, risky, or prohibited based on your dietary preferences and allergies.",
+      "step3_title": "Shop Safely",
+      "step3_desc": "Make informed decisions with detailed ingredient lists and personalized safety recommendations for your health."
+    }
+  },
+  "Testimonials": {
+    "title": "Loved by Thousands",
+    "subtitle": "See what our users are saying about PURO",
+    "reviews": {
+      "sarah": {
+        "name": "Sarah",
+        "text": "This app has been a lifesaver! As someone with celiac disease, I can now shop with confidence. The instant scanning feature is incredibly accurate.",
+        "role": "Celiac Warrior"
+      },
+      "michael": {
+        "name": "Michael",
+        "text": "Finally, an app that understands multiple dietary needs! I'm vegan and gluten-free, and the app handles both perfectly. Highly recommend!",
+        "role": "Vegan Advocate"
+      },
+      "emma": {
+        "name": "Emma",
+        "text": "The interface is so intuitive! My mom, who's not tech-savvy, uses it without any issues. The color-coded results make decision-making super easy.",
+        "role": "Health Enthusiast"
+      }
+    }
+  },
+  "Download": {
+    "title": "Ready to Start Your Safe Shopping Journey?",
+    "subtitle": "Join thousands of users who trust PURO for their dietary safety. Download now and scan your first product!",
+    "appStore": "Download on the App Store",
+    "googlePlay": "Get it on Google Play",
+    "webVersion": "Or Try Web Version Now",
+    "downloadPrefix": "Download on the:",
+    "getItOn": "Get it on:"
+  },
+  "Footer": {
+    "description": "Your trusted companion for safe and informed dietary choices.",
+    "product": "Product",
+    "company": "Company",
+    "legal": "Legal",
+    "links": {
+      "features": "Features",
+      "howItWorks": "How It Works",
+      "tryNow": "Try Now",
+      "download": "Download",
+      "about": "About Us",
+      "contact": "Contact",
+      "blog": "Blog",
+      "careers": "Careers",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service",
+      "cookie": "Cookie Policy",
+      "disclaimer": "Disclaimer"
+    },
+    "rights": "© 2026 Glutensizim. All rights reserved."
+  }
+}
