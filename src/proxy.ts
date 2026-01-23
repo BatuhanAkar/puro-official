@@ -1,5 +1,11 @@
-// middleware.ts
+import createMiddleware from 'next-intl/middleware';
+import { routing } from './i18n/routing';
+
+export default createMiddleware(routing);
+
 export const config = {
+  // Statik dosyalar ve API hariç her şeyi yakala
+
   matcher: [
     // 1. Dil öneklerini yakala
     '/', // Ana dizini de ekleyelim ki yönlendirme sağlıklı başlasın
