@@ -1,4 +1,8 @@
 {
+  "Metadata": {
+    "title": "PURO | Pure Only - Ürünleri Tara, Güvende Kal",
+    "description": "Kişisel sağlık rehberiniz. Barkod tarayarak glutensiz, vegan ve laktozsuz ürünleri anında bulun."
+  },
   "About": {
     "title": "Neden PURO?",
     "story": "Gıdaların karmaşık dünyasında 'saf' olanın peşindeyiz. İsmimizi Latince 'Purus' (Arı), Fransızca 'Pur' (Saf) ve küresel 'Pure Only' (Sadece Saf) felsefemizden alıyoruz.",
@@ -152,7 +156,12 @@
     },
     "cookies": {
       "title": "Çerez ve Yerel Depolama Politikası",
-      "content": "Puro, sadece oturumunuzu açık tutmak ve dil tercihlerinizi hatırlamak için zorunlu teknik yöntemleri ve cihazınızın yerel depolama (Local Storage) birimini kullanır. Reklam amaçlı takip çerezleri kullanılmamaktadır."
+      "content": "Puro, oturumunuzu aktif tutmak ve dil tercihlerinizi hatırlamak için yalnızca temel teknik yöntemleri ve cihazınızın yerel depolamasını kullanır. Reklam amaçlı takip çerezleri kullanmıyoruz.",
+      "techTitle": "Hangi Teknolojileri Kullanıyoruz?",
+      "localStorageTitle": "Yerel Depolama (Local Storage):",
+      "localStorageContent": "Beslenme tercihlerinizin ve filtrelerinizin cihazınızda saklanması için.",
+      "techIdTitle": "Teknik Tanımlayıcılar:",
+      "techIdContent": "Güvenli giriş (Auth) oturumunuzun yönetilmesi için."
     }
   }
 }

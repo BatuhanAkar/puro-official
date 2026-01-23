@@ -9,12 +9,15 @@ export default function CookiePolicyPage() {
       <section>
         <p>{t('content')}</p>
         
-        {/* Avukat notu: Buraya sabit bir madde ekliyorum çünkü bu teknik bir zorunluluk */}
         <div className="mt-8">
-          <h3>Hangi Teknolojileri Kullanıyoruz?</h3>
-          <ul className="list-disc pl-5 space-y-2">
-            <li><strong>Yerel Depolama (Local Storage):</strong> Beslenme tercihlerinizin ve filtrelerinizin cihazınızda saklanması için.</li>
-            <li><strong>Teknik Tanımlayıcılar:</strong> Güvenli giriş (Auth) oturumunuzun yönetilmesi için.</li>
+          <h3 className="text-xl font-bold mb-4">{t('techTitle')}</h3>
+          <ul className="list-disc pl-5 space-y-4">
+            <li>
+              <strong>{t('localStorageTitle')}</strong> {t('localStorageContent')}
+            </li>
+            <li>
+              <strong>{t('techIdTitle')}</strong> {t('techIdContent')}
+            </li>
           </ul>
         </div>
       </section>

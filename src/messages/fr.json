@@ -1,4 +1,8 @@
 {
+  "Metadata": {
+    "title": "PURO | Pure Only - Scannez, Vivez en Sécurité",
+    "description": "Votre gardien alimentaire personnel. Scannez les codes-barres pour trouver des produits sans gluten, véganes et sans lactose."
+  },
   "About": {
     "title": "Pourquoi PURO ?",
     "story": "Dans le monde complexe de la nutrition, nous recherchons le « pur ». Notre nom s'inspire du latin « Purus », du français « Pur » et de notre philosophie mondiale « Pure Only » (Pur-O).",
@@ -152,7 +156,12 @@
     },
     "cookies": {
       "title": "Politique relative aux cookies et au stockage local",
-      "content": "Puro utilise uniquement des méthodes techniques essentielles et le stockage local de votre appareil pour maintenir votre session active et mémoriser vos préférences linguistiques. Nous n'utilisons pas de cookies de suivi à des fins publicitaires."
+      "content": "Puro utilise uniquement des méthodes techniques essentielles et le stockage local de votre appareil pour maintenir votre session active et mémoriser vos préférences linguistiques. Nous n'utilisons pas de cookies de suivi à des fins publicitaires.",
+      "techTitle": "Quelles technologies utilisons-nous ?",
+      "localStorageTitle": "Stockage Local (Local Storage) :",
+      "localStorageContent": "Pour stocker vos préférences alimentaires et vos filtres sur votre appareil.",
+      "techIdTitle": "Identifiants techniques :",
+      "techIdContent": "Pour gérer votre session de connexion sécurisée (Auth)."
     }
   }
 }

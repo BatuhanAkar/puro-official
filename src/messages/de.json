@@ -1,4 +1,8 @@
 {
+  "Metadata": {
+    "title": "PURO | Pure Only - Produkte scannen, Sicher leben",
+    "description": "Ihr persönlicher Ernährungsberater. Scannen Sie Barcodes, um glutenfreie, vegane und laktosefreie Produkte zu finden."
+  },
   "About": {
     "title": "Warum PURO?",
     "story": "In der komplexen Welt der Ernährung suchen wir nach dem 'Reinen'. Unser Name ist inspiriert vom lateinischen 'Purus', dem französischen 'Pur' und unserer globalen 'Pure Only' (Pur-O) Philosophie.",
@@ -152,7 +156,12 @@
     },
     "cookies": {
       "title": "Cookie- und Lokale Speicherrichtlinie",
-      "content": "Puro verwendet nur notwendige technische Methoden und den lokalen Speicher Ihres Geräts, um Ihre Sitzung aktiv zu halten und Ihre Sprachpräferenzen zu speichern. Wir verwenden keine Tracking-Cookies für Werbezwecke."
+      "content": "Puro verwendet nur wesentliche technische Methoden und den lokalen Speicher Ihres Geräts, um Ihre Sitzung aktiv zu halten und Ihre Sprachpräferenzen zu speichern. Wir verwenden keine Tracking-Cookies für Werbezwecke.",
+      "techTitle": "Welche Technologien verwenden wir?",
+      "localStorageTitle": "Lokaler Speicher (Local Storage):",
+      "localStorageContent": "Um Ihre Ernährungspräferenzen und Filter auf Ihrem Gerät zu speichern.",
+      "techIdTitle": "Technische Identifikatoren:",
+      "techIdContent": "Um Ihre sichere Anmeldung (Auth-Sitzung) zu verwalten."
     }
   }
 }

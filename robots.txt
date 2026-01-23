@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Site haritasının yerini Google'a fısıldayalım
+Sitemap: https://puroonly.com/sitemap.xml
