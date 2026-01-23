@@ -6,12 +6,12 @@
   },
   "Nav": {
     "features": "Özellikler",
-    "howItWorks":"Nasıl Çalışır",
+    "howItWorks": "Nasıl Çalışır",
     "whypuro": "Neden PURO",
     "testimonials": "Referanslar",
-    "download":"İndir",
+    "download": "İndir",
     "launchApp": "Uygulamayı Aç"
-  }, 
+  },
   "Hero": {
     "badge": "Sağlık Koruyucunuz",
     "motto": "PUR-O: Pure Only — Sadece Saf İçerik",
@@ -21,74 +21,77 @@
     "tryNow": "Hemen Dene - Ücretsiz",
     "downloadApp": "Uygulamayı İndir",
     "stats": {
-      "productCount": "3Milyon+",
+      "productCount": "3,000,000",
+      "plus": "+",
       "products": "Ürün",
-      "users": "Kullanıcı",
-      "rating": "Puan"
+      "description": "Analiz edilmiş güvenilir ürün verisi ve her gün büyüyen dev kütüphane."
     },
     "appPreview": {
-      "safeStatus": "✓ Bugün güvendesiniz",
+      "safeTitle": "Bugün Güvendesin",
+      "scanningFor": "Glüten ve Vegan İçerik Arıyor",
       "scanButton": "Barkod Tara",
-      "preferences": "Tercihleriniz",
-      "glutenFree": "Glutensiz",
-      "lactoseFree": "Laktozsuz",
-      "recentScans": "Son Taramalar",
-      "safe": "Güvenli",
-      "risky": "Riskli",
-      "riceCrackers": "Pirinç Patlağı",
-      "trailMix": "Kokteyl Kuruyemiş"
+      "recent": "Son Taramalar"
     }
   },
   "Features": {
     "title": "Güvenliğiniz İçin Güçlü Özellikler",
     "subtitle": "Bilinçli beslenme seçimleri yapmanız için ihtiyacınız olan her şey anında yanınızda.",
     "items": {
-        "scan_title": "Anında Barkod Tarama",
-        "scan_desc": "Diyet ihtiyaçlarınıza uygun olup olmadığını görmek için herhangi bir ürün barkodunu tarayın. Hızlı ve güvenilir.",
-        "alerts_title": "Akıllı Güvenlik Uyarıları",
-        "alerts_desc": "Net renk kodlu sonuçlar: Güvenli için yeşil, riskli çapraz bulaşma için sarı, yasaklı ürünler için kırmızı.",
-        "filters_title": "Çoklu Diyet Filtreleri",
-        "filters_desc": "Glutensiz, laktozsuz, vegan ve şekersiz gereksinimleri tek bir uygulamada takip edin.",
-        "history_title": "Tarama Geçmişi Takibi",
-        "history_desc": "Daha sonra kolayca başvurmak için taradığınız tüm ürünlerin geçmişini kayıt altında tutun.",
-        "offline_title": "Çevrimdışı Mod",
-        "offline_desc": "İnternet bağlantınız olmasa bile tarama geçmişinize ve tercihlerinize erişin.",
-        "ingredients_title": "Detaylı İçerik Listesi",
-        "ingredients_desc": "Alerjenler ve yasaklı maddeler hakkında net uyarılar içeren eksiksiz içerik dökümlerini görüntüleyin."
-        
+      "scan_title": "Anında Barkod Tarama",
+      "scan_desc": "Diyet ihtiyaçlarınıza uygun olup olmadığını görmek için herhangi bir ürün barkodunu tarayın. Hızlı ve güvenilir.",
+      "alerts_title": "Akıllı Güvenlik Uyarıları",
+      "alerts_desc": "Net renk kodlu sonuçlar: Güvenli için yeşil, riskli çapraz bulaşma için sarı, yasaklı ürünler için kırmızı.",
+      "filters_title": "Çoklu Diyet Filtreleri",
+      "filters_desc": "Glutensiz, laktozsuz, vegan ve şekersiz gereksinimleri tek bir uygulamada takip edin.",
+      "history_title": "Tarama Geçmişi Takibi",
+      "history_desc": "Daha sonra kolayca başvurmak için taradığınız tüm ürünlerin geçmişini kayıt altında tutun.",
+      "offline_title": "Çevrimdışı Mod",
+      "offline_desc": "İnternet bağlantınız olmasa bile tarama geçmişinize ve tercihlerinize erişin.",
+      "ingredients_title": "Detaylı İçerik Listesi",
+      "ingredients_desc": "Alerjenler ve yasaklı maddeler hakkında net uyarılar içeren eksiksiz içerik dökümlerini görüntüleyin."
     }
   },
   "HowItWorks": {
     "title": "Nasıl Çalışır?",
     "subtitle": "Daha güvenli alışveriş için üç basit adım",
     "steps": {
-        "step1_title": "Ürünü Tara",
-        "step1_desc": "Uygulamayı açın ve kameranızı barkoda doğrultun. Tarayıcımız düşük ışıkta bile anında çalışır.",
-        "step2_title": "Sonuçları Al",
-        "step2_desc": "Diyet tercihlerinize ve alerjilerinize göre ürünün güvenli mi yoksa yasaklı mı olduğunu anında görün.",
-        "step3_title": "Güvenle Alışveriş Yap",
-        "step3_desc": "Detaylı içerik listeleri ve kişiselleştirilmiş sağlık önerileriyle bilinçli kararlar verin."
+      "step1_title": "Ürünü Tara",
+      "step1_desc": "Uygulamayı açın ve kameranızı barkoda doğrultun. Tarayıcımız düşük ışıkta bile anında çalışır.",
+      "step2_title": "Sonuçları Al",
+      "step2_desc": "Diyet tercihlerinize ve alerjilerinize göre ürünün güvenli mi yoksa yasaklı mı olduğunu anında görün.",
+      "step3_title": "Güvenle Alışveriş Yap",
+      "step3_desc": "Detaylı içerik listeleri ve kişiselleştirilmiş sağlık önerileriyle bilinçli kararlar verin."
     }
   },
   "Testimonials": {
     "title": "Binlerce Kişi Tarafından Sevildi",
     "subtitle": "Kullanıcılarımızın PURO hakkında neler söylediğine göz atın",
+    "form": {
+      "title": "Senin Deneyimin Bizim İçin Değerli",
+      "subtitle": "Puro hakkında ne düşünüyorsun? Görüşlerini bizimle paylaş!",
+      "placeholderName": "Adın Soyadın",
+      "placeholderRole": "Unvanın (Örn: Anne, Diyetisyen)",
+      "placeholderText": "Puro hayatını nasıl kolaylaştırdı? Deneyimini yaz...",
+      "submit": "Yorumu Yayınla",
+      "success": "Harika! Yorumun başarıyla alındı.",
+      "error": "Bir şeyler ters gitti, lütfen tekrar dene."
+    },
     "reviews": {
-        "sarah": {
+      "sarah": {
         "name": "Sarah",
         "text": "Bu uygulama hayat kurtarıcı! Çölyak hastası olarak artık güvenle alışveriş yapabiliyorum. Tarama özelliği inanılmaz derecede doğru.",
         "role": "Çölyak Savaşçısı"
-        },
-        "michael": {
+      },
+      "michael": {
         "name": "Michael",
         "text": "Sonunda birden fazla diyet ihtiyacını anlayan bir uygulama! Hem veganım hem glutensiz besleniyorum, uygulama ikisini de mükemmel yönetiyor.",
         "role": "Vegan Savunucusu"
-        },
-        "emma": {
+      },
+      "emma": {
         "name": "Emma",
         "text": "Arayüz çok sezgisel! Teknolojiyle arası pek iyi olmayan annem bile sorunsuz kullanıyor. Renk kodlu sonuçlar karar vermeyi çok kolaylaştırıyor.",
         "role": "Sağlık Meraklısı"
-        }
+      }
     }
   },
   "Download": {
@@ -101,24 +104,55 @@
     "getItOn": "Şuradan alın:"
   },
   "Footer": {
-    "description": "Güvenli ve bilinçli beslenme seçimleri için güvenilir yol arkadaşınız.",
+    "description": "Sağlıklı seçimler yapmanız için akıllı içerik rehberiniz.",
     "product": "Ürün",
-    "company": "Kurumsal",
     "legal": "Yasal",
-    "links": {
-      "features": "Özellikler",
-      "howItWorks": "Nasıl Çalışır",
-      "tryNow": "Hemen Dene",
-      "download": "İndir",
-      "about": "Hakkımızda",
-      "contact": "İletişim",
-      "blog": "Blog",
-      "careers": "Kariyer",
-      "privacy": "Gizlilik Politikası",
-      "terms": "Kullanım Şartları",
-      "cookie": "Çerez Politikası",
-      "disclaimer": "Feragatname"
+    "rights": "tüm hakları saklıdır.",
+    "privacyPolicy": "Gizlilik Politikası",
+    "termsOfService": "Kullanım Şartları",
+    "cookiePolicy": "Çerez Politikası",
+    "disclaimer": "Feragatname"
+  },
+  "Legal": {
+    "privacy": {
+      "title": "Gizlilik Politikası",
+      "lastUpdated": "22 Ocak 2026",
+      "intro": "Puro olarak gizliliğinize en yüksek önemi veriyoruz. Bu politika, uygulamamızı kullandığınızda hangi verilerin işlendiğini ve gizliliğinizin nasıl korunduğunu açıklar.",
+      "sections": {
+        "localData": {
+          "title": "1. Cihaz Üzerinde Tutulan Veriler",
+          "content": "Beslenme tercihlerinize ilişkin filtreler ve kişisel seçimleriniz tamamen sizin cihazınızda depolanır. Bu veriler hiçbir şekilde sunucularımıza aktarılmaz veya tarafımızca saklanmaz."
+        },
+        "processedData": {
+          "title": "2. İşlenen Veriler ve Amaçları",
+          "content": "Uygulamanın çalışabilmesi için sınırlı düzeyde veri işlenmektedir:",
+          "items": [
+            "Kimlik Doğrulama: Güvenli giriş yapabilmeniz için sağladığınız bilgiler.",
+            "Ürün Raporlama: Eksik ürün bildirimlerinde gönderdiğiniz görseller, sadece ürünün sisteme eklenmesi sürecinde geçici olarak işlenir ve ardından silinir.",
+            "Analiz: Uygulamanın performansını artırmak ve hataları gidermek amacıyla anonim kullanım verileri toplanabilir."
+          ]
+        },
+        "thirdParty": {
+          "title": "3. Altyapı ve Veri Saklama",
+          "content": "Fiziksel bir sunucumuz bulunmamakta olup, tüm altyapı hizmetleri global bulut sağlayıcılar üzerinden yürütülmektedir. Verileriniz endüstri standardı şifreleme yöntemleri ile korunmaktadır."
+        }
+      }
     },
-    "rights": "© 2026 Glutensizim. Tüm hakları saklıdır."
+    "terms": {
+      "title": "Hizmet Şartları",
+      "lastUpdated": "22 Ocak 2026",
+      "disclaimer": {
+        "title": "Önemli Tıbbi Uyarı",
+        "content": "Puro tarafından sunulan veriler sadece bilgilendirme amaçlıdır. Uygulamamız bir tıbbi teşhis veya danışmanlık aracı değildir. İçerik bilgileri zamanla değişebileceğinden, hayati risk taşıyan durumlarda daima ürün ambalajındaki bilgileri kontrol etmelisiniz."
+      },
+      "usage": {
+        "title": "Kullanım Koşulları",
+        "content": "Kullanıcılar, bildirdikleri verilerin doğruluğundan ve uygulama üzerinden aldıkları bilgilere dayanarak gerçekleştirdikleri eylemlerden bizzat sorumludur. Veritabanındaki olası hatalardan dolayı Puro sorumlu tutulamaz."
+      }
+    },
+    "cookies": {
+      "title": "Çerez ve Yerel Depolama Politikası",
+      "content": "Puro, sadece oturumunuzu açık tutmak ve dil tercihlerinizi hatırlamak için zorunlu teknik yöntemleri ve cihazınızın yerel depolama (Local Storage) birimini kullanır. Reklam amaçlı takip çerezleri kullanılmamaktadır."
+    }
   }
 }

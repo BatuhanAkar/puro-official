@@ -3,6 +3,7 @@
 import Image from 'next/image';
 import { LaunchButton, ScrollLink } from "./LandingPageClient";
 import { useTranslations } from "next-intl";
+import { Link } from '@/i18n/routing';
 
 export default function Footer() {
   const t = useTranslations('Footer');
@@ -60,25 +61,31 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Company */}
-          <div>
-            <h3 className="text-white font-semibold mb-4">{t('company')}</h3>
-            <ul className="space-y-2 text-sm">
-              <li><a href="#" className="hover:text-safe-green transition-colors">About Us</a></li>
-              <li><a href="#" className="hover:text-safe-green transition-colors">Contact</a></li>
-              <li><a href="#" className="hover:text-safe-green transition-colors">Blog</a></li>
-              <li><a href="#" className="hover:text-safe-green transition-colors">Careers</a></li>
-            </ul>
-          </div>
-
           {/* Legal */}
           <div>
             <h3 className="text-white font-semibold mb-4">{t('legal')}</h3>
-            <ul className="space-y-2 text-sm">
-              <li><a href="#" className="hover:text-safe-green transition-colors">Privacy Policy</a></li>
-              <li><a href="#" className="hover:text-safe-green transition-colors">Terms of Service</a></li>
-              <li><a href="#" className="hover:text-safe-green transition-colors">Cookie Policy</a></li>
-              <li><a href="#" className="hover:text-safe-green transition-colors">Disclaimer</a></li>
+            <ul className="space-y-2 text-sm flex flex-col">
+              <li>
+                <Link href="/privacy-policy" className="hover:text-safe-green transition-colors">
+                  {t('privacyPolicy')}
+                </Link>
+              </li>
+              <li>
+                <Link href="/terms" className="hover:text-safe-green transition-colors">
+                  {t('termsOfService')}
+                </Link>
+              </li>
+              <li>
+                <Link href="/cookie-policy" className="hover:text-safe-green transition-colors">
+                  {t('cookiePolicy')}
+                </Link>
+              </li>
+              <li>
+                {/* Disclaimer genelde Terms içindeki tıbbi uyarıdır, direkt oraya yönlendirebilirsin */}
+                <Link href="/terms" className="hover:text-safe-green transition-colors">
+                  {t('disclaimer')}
+                </Link>
+              </li>
             </ul>
           </div>
         </div>
@@ -87,13 +94,8 @@ export default function Footer() {
         <div className="border-t border-gray-800 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center">
             <p className="text-sm text-gray-400 mb-4 md:mb-0">
-              © {new Date().getFullYear()} Puro Health. {t('rights')}
+              © {new Date().getFullYear()} Puro {t('rights')}
             </p>
-            <div className="flex space-x-6">
-              <SocialIcon platform="twitter" />
-              <SocialIcon platform="instagram" />
-              <SocialIcon platform="facebook" />
-            </div>
           </div>
         </div>
       </div>

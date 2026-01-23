@@ -1,7 +1,8 @@
 "use client";
 
+import Image from 'next/image';
 import { motion } from "framer-motion";
-import { Shield, Scan } from "lucide-react";
+import { Shield, Scan, Leaf, ScanBarcode, Settings } from "lucide-react";
 import { LaunchButton, ScrollLink } from "./LandingPageClient";
 import { useTranslations } from "next-intl";
 
@@ -57,66 +58,143 @@ export default function HeroSection() {
               </ScrollLink>
             </div>
 
-            {/* Stats */}
-            <div className="mt-12 grid grid-cols-3 gap-6">
-              <div>
-                <div className="text-3xl md:text-4xl font-bold text-gluten-free-green">{t('stats.productCount')}</div>
-                <div className="text-sm text-gray-600 mt-1">{t('stats.products')}</div>
+            {/* Stats - Dolgun ve Güven Verici Yapı */}
+            <div className="mt-12 flex flex-col sm:flex-row items-center gap-4 py-4 border-y border-gray-100">
+              <div className="flex -space-x-2">
+                {/* Küçük kullanıcı ikonları veya minik ürün görselleri gibi bir görsel derinlik (isteğe bağlı) */}
+                {[1, 2, 3, 4].map((i) => (
+                  <div key={i} className="w-10 h-10 rounded-full border-2 border-white bg-gray-200 flex items-center justify-center overflow-hidden">
+                    <div className="w-full h-full bg-gradient-to-br from-safe-green/20 to-safe-green/40" />
+                  </div>
+                ))}
+                <div className="w-10 h-10 rounded-full border-2 border-white bg-safe-green flex items-center justify-center text-white text-xs font-bold">
+                  +
+                </div>
               </div>
-              <div>
-                <div className="text-3xl md:text-4xl font-bold text-gluten-free-green">10k+</div>
-                <div className="text-sm text-gray-600 mt-1">{t('stats.users')}</div>
-              </div>
-              <div>
-                <div className="text-3xl md:text-4xl font-bold text-gluten-free-green">4.8★</div>
-                <div className="text-sm text-gray-600 mt-1">{t('stats.rating')}</div>
+
+              <div className="text-center sm:text-left">
+                <div className="flex items-center justify-center sm:justify-start gap-2">
+                  <span className="text-3xl md:text-4xl font-extrabold text-gray-900 tracking-tight">
+                    {t('stats.productCount')}
+                  </span>
+                  <span className="text-gluten-free-green font-bold text-lg leading-none">
+                    {t('stats.plus')}
+                  </span>
+                </div>
+                <p className="text-sm md:text-base text-gray-600 font-medium">
+                  {t('stats.description')}
+                </p>
               </div>
             </div>
           </motion.div>
 
-          {/* Right Content - App Preview */}
+          {/* Right Content - App Preview (Dashboard Design) */}
           <motion.div
             initial={{ opacity: 0, x: 50 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.6, delay: 0.2 }}
             className="relative"
           >
-            <div className="relative mx-auto w-full max-w-sm lg:max-w-md">
-              <div className="relative bg-gray-900 rounded-[3rem] p-3 shadow-2xl border-4 border-gray-800">
-                <div className="bg-white rounded-[2.5rem] overflow-hidden">
-                  <div className="bg-white px-6 pt-3 pb-2 flex justify-between items-center text-xs font-bold">
-                    <span>9:41</span>
-                    <div className="w-12 h-4 bg-black rounded-full"></div>
+            <div className="relative mx-auto w-full max-w-[320px] lg:max-w-[360px]">
+              {/* Telefon Kasası */}
+              <div className="relative bg-gray-900 rounded-[3.5rem] p-3 shadow-[0_50px_100px_-20px_rgba(0,0,0,0.3)] border-[6px] border-gray-800">
+                {/* Ekran */}
+                <div className="bg-white rounded-[2.8rem] overflow-hidden border border-gray-100 flex flex-col h-[650px]">
+
+                  {/* iOS StatusBar Simülasyonu */}
+                  <div className="bg-[#F5F5F5] px-8 pt-6 pb-2 flex justify-between items-center">
+                    <span className="text-xs font-bold text-gray-900">9:41</span>
+                    <div className="w-16 h-5 bg-black rounded-full relative">
+                      <div className="absolute right-2 top-1.5 w-1 h-1 bg-white/20 rounded-full"></div>
+                    </div>
+                    <div className="flex gap-1">
+                      <div className="w-3 h-3 bg-gray-900 rounded-full scale-50"></div>
+                    </div>
                   </div>
 
-                  {/* App Content Preview */}
-                  <div className="bg-gray-50 px-6 py-8 min-h-[500px]">
-                    <div className="text-center mb-6">
-                      <div className="w-16 h-16 bg-gradient-to-br from-gluten-free-green to-safe-green rounded-2xl flex items-center justify-center mx-auto mb-3 shadow-lg">
-                        <span className="text-3xl">🌾</span>
+                  {/* APP DASHBOARD CONTENT */}
+                  <div className="flex-1 flex flex-col bg-gradient-to-b from-[#F5F5F5] to-white overflow-hidden">
+
+                    {/* Header Part */}
+                    <div className="px-6 py-4 flex items-center justify-between">
+                      <div className="flex items-center gap-2">
+                        <div className="w-10 h-10 rounded-xl bg-white shadow-sm flex items-center justify-center p-1 border border-gray-100">
+                          <Image src="/apple-touch-icon.png" alt="Logo" width={32} height={32} />
+                        </div>
+                        <div className="flex flex-col">
+                          <span className="text-lg font-black text-gray-900 leading-none italic uppercase tracking-tighter">PURO</span>
+                          <div className="flex items-center">
+                            <span className="text-[7px] font-black text-gray-400 tracking-widest uppercase">PURE</span>
+                            <span className="text-[7px] font-black text-safe-green tracking-widest uppercase">ONLY</span>
+                          </div>
+                        </div>
                       </div>
-                      <h2 className="text-2xl font-bold text-gray-900 uppercase tracking-tighter">Puro</h2>
-                      <p className="text-sm text-safe-green mt-1 font-medium">✓ {t('appPreview.safeStatus')}</p>
+                      <div className="p-2 rounded-lg bg-white border border-gray-200 shadow-sm text-gray-400">
+                        <Settings size={14} />
+                      </div>
                     </div>
 
-                    <div className="w-full py-6 bg-gradient-to-r from-gluten-free-green to-safe-green text-white rounded-2xl shadow-lg mb-6 flex items-center justify-center space-x-3">
-                      <Scan size={28} />
-                      <span className="text-xl font-semibold">{t('appPreview.scanButton')}</span>
-                    </div>
-
-                    <div className="bg-white rounded-xl p-4 shadow-sm mb-4">
-                      <div className="flex flex-wrap gap-2">
-                        <span className="px-3 py-1 bg-muted text-safe-green rounded-full text-xs font-bold">🌾 GLUTEN-FREE</span>
-                        <span className="px-3 py-1 bg-gray-100 text-gray-400 rounded-full text-xs font-bold">VEGAN</span>
+                    {/* Active Filters (Pills) */}
+                    <div className="px-6 flex gap-1.5 overflow-hidden">
+                      <div className="px-2.5 py-1 rounded-full bg-green-50 border border-safe-green/20 flex items-center gap-1">
+                        <span className="text-[10px]">🌾</span>
+                        <span className="text-[9px] font-bold text-safe-green-dark uppercase">Gluten</span>
+                      </div>
+                      <div className="px-2.5 py-1 rounded-full bg-green-50 border border-safe-green/20 flex items-center gap-1">
+                        <span className="text-[10px]">🌱</span>
+                        <span className="text-[9px] font-bold text-safe-green-dark uppercase">Vegan</span>
                       </div>
                     </div>
+
+                    {/* Action Area */}
+                    <div className="flex-1 flex flex-col items-center justify-center px-6">
+                      <div className="text-center mb-6">
+                        <div className="w-12 h-12 rounded-full bg-green-100 flex items-center justify-center mx-auto mb-3">
+                          <Leaf className="w-6 h-6 text-safe-green" />
+                        </div>
+                        <h3 className="text-xl font-bold text-gray-800 italic">{t('appPreview.safeTitle')}</h3>
+                        <p className="text-[8px] font-black text-gray-400 uppercase tracking-widest mt-1">
+                          {t('appPreview.scanningFor')}
+                        </p>
+                      </div>
+
+                      {/* Scan Button (Mevcut App Animasyonuyla) */}
+                      <div className="w-44 h-44 rounded-[2.5rem] bg-gradient-to-br from-gluten-free-green to-safe-green shadow-xl flex flex-col items-center justify-center gap-3 relative overflow-hidden group">
+                        <ScanBarcode className="w-12 h-12 text-white" strokeWidth={1.5} />
+                        <span className="text-[9px] font-black text-white tracking-[0.2em] uppercase">
+                          {t('appPreview.scanButton')}
+                        </span>
+                      </div>
+                    </div>
+
+                    {/* Recent Scans (Preview) */}
+                    <div className="px-6 pb-8">
+                      <div className="flex items-center justify-between mb-3">
+                        <span className="text-[9px] font-black text-black uppercase tracking-widest">{t('appPreview.recent')}</span>
+                      </div>
+                      <div className="space-y-2 opacity-60">
+                        {[1, 2].map((i) => (
+                          <div key={i} className="flex items-center gap-3 p-2.5 bg-white rounded-xl border border-gray-100 shadow-sm">
+                            <div className="w-2 h-2 rounded-full bg-safe-green" />
+                            <div className="flex-1 h-2 bg-gray-100 rounded-full" />
+                            <div className="w-10 h-4 bg-green-50 rounded-md" />
+                          </div>
+                        ))}
+                      </div>
+                    </div>
+
                   </div>
                 </div>
               </div>
 
-              {/* Floating Icons */}
-              <motion.div animate={{ y: [0, -10, 0] }} transition={{ duration: 3, repeat: Infinity }} className="absolute -right-4 top-20 bg-white p-3 rounded-xl shadow-lg text-2xl">✓</motion.div>
-              <motion.div animate={{ y: [0, 10, 0] }} transition={{ duration: 2.5, repeat: Infinity }} className="absolute -left-4 bottom-32 bg-white p-3 rounded-xl shadow-lg text-2xl">🌱</motion.div>
+              {/* Floating Elements (Daha sade) */}
+              <motion.div animate={{ y: [0, -10, 0] }} transition={{ duration: 3, repeat: Infinity }} className="absolute -right-6 top-1/4 bg-white p-4 rounded-2xl shadow-xl border border-gray-50 flex items-center gap-3">
+                <div className="w-8 h-8 rounded-lg bg-green-100 flex items-center justify-center text-safe-green font-bold text-xl">✓</div>
+                <div className="flex flex-col">
+                  <span className="text-[10px] font-black text-gray-400 uppercase tracking-tighter">Status</span>
+                  <span className="text-xs font-bold text-gray-900 uppercase">Pure & Safe</span>
+                </div>
+              </motion.div>
             </div>
           </motion.div>
         </div>

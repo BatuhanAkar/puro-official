@@ -8,6 +8,7 @@ import Testimonials from "@/components/landing/Testimonials";
 import DownloadSection from "@/components/landing/DownloadSection";
 import Footer from "@/components/landing/Footer";
 import AboutSection from '@/components/landing/AboutSection';
+import TestimonialForm from "@/components/landing/TestimonialForm";
 
 export default function Page() {
   const t = useTranslations('Nav');
@@ -45,9 +46,6 @@ export default function Page() {
               <ScrollLink id="about" className="text-gray-700 hover:text-gluten-free-green transition-colors font-medium cursor-pointer">
                 {t('whypuro')}
               </ScrollLink>
-              <ScrollLink id="testimonials" className="text-gray-700 hover:text-gluten-free-green transition-colors font-medium cursor-pointer">
-                {t('testimonials')}
-              </ScrollLink>
               <ScrollLink id="download" className="text-gray-700 hover:text-gluten-free-green transition-colors font-medium cursor-pointer">
                 {t('download')}
               </ScrollLink>
@@ -71,9 +69,6 @@ export default function Page() {
                 <ScrollLink id="about" className="block w-full text-left px-4 py-2 text-gray-700 hover:bg-muted rounded-lg transition-colors font-medium">
                   {t('whypuro')}
                 </ScrollLink>
-                <ScrollLink id="testimonials" className="block w-full text-left px-4 py-2 text-gray-700 hover:bg-muted rounded-lg transition-colors font-medium">
-                  {t('testimonials')}
-                </ScrollLink>
                 <ScrollLink id="download" className="block w-full text-left px-4 py-2 text-gray-700 hover:bg-muted rounded-lg transition-colors font-medium">
                   {t('download')}
                 </ScrollLink>
@@ -92,7 +87,6 @@ export default function Page() {
         <FeaturesSection />
         <AboutSection />
         <HowItWorks />
-        <Testimonials />
         <DownloadSection />
       </main>
       <Footer />

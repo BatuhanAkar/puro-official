@@ -21,22 +21,16 @@
     "tryNow": "Essayer maintenant - Gratuit",
     "downloadApp": "Télécharger l'application",
     "stats": {
-      "productCount": "3Millions+",
+      "productCount": "3,000,000",
+      "plus": "+",
       "products": "Produits",
-      "users": "Utilisateurs",
-      "rating": "Note"
+      "description": "Données de produits fiables analysées avec une bibliothèque qui s'agrandit chaque jour."
     },
     "appPreview": {
-      "safeStatus": "✓ Vous êtes en sécurité",
-      "scanButton": "Scanner le code",
-      "preferences": "Vos préférences",
-      "glutenFree": "Sans Gluten",
-      "lactoseFree": "Sans Lactose",
-      "recentScans": "Scans récents",
-      "safe": "Sûr",
-      "risky": "Risqué",
-      "riceCrackers": "Galettes de riz",
-      "trailMix": "Mélange apéritif"
+      "safeTitle": "Vous êtes en Sécurité",
+      "scanningFor": "Analyse du Gluten et Vegan",
+      "scanButton": "Scanner le Code",
+      "recent": "Scans Récents"
     }
   },
   "Features": {
@@ -72,6 +66,16 @@
   "Testimonials": {
     "title": "Aimé par des milliers d'utilisateurs",
     "subtitle": "Découvrez ce que nos utilisateurs disent de PURO",
+    "form": {
+      "title": "Votre expérience nous est précieuse",
+      "subtitle": "Que pensez-vous de Puro ? Partagez vos impressions !",
+      "placeholderName": "Nom et Prénom",
+      "placeholderRole": "Votre rôle (ex: Mère, Diététicien)",
+      "placeholderText": "Comment Puro a facilité votre vie ? Écrivez votre expérience...",
+      "submit": "Publier l'avis",
+      "success": "Génial ! Votre avis a été reçu avec succès.",
+      "error": "Une erreur est survenue, veuillez réessayer."
+    },
     "reviews": {
       "sarah": {
         "name": "Sarah",
@@ -100,24 +104,55 @@
     "getItOn": "Disponible sur :"
   },
   "Footer": {
-    "description": "Votre compagnon de confiance pour des choix alimentaires sûrs et éclairés.",
+    "description": "Votre guide intelligent des ingrédients pour faire des choix sains.",
     "product": "Produit",
-    "company": "Société",
     "legal": "Juridique",
-    "links": {
-      "features": "Fonctionnalités",
-      "howItWorks": "Comment ça marche",
-      "tryNow": "Essayer",
-      "download": "Télécharger",
-      "about": "À propos",
-      "contact": "Contact",
-      "blog": "Blog",
-      "careers": "Carrières",
-      "privacy": "Confidentialité",
-      "terms": "Conditions d'utilisation",
-      "cookie": "Politique de cookies",
-      "disclaimer": "Clause de non-responsabilité"
+    "rights": "tous droits réservés.",
+    "privacyPolicy": "Politique de Confidentialité",
+    "termsOfService": "Conditions d'Utilisation",
+    "cookiePolicy": "Politique relative aux cookies",
+    "disclaimer": "Avis de non-responsabilité"
+  },
+  "Legal": {
+    "privacy": {
+      "title": "Politique de Confidentialité",
+      "lastUpdated": "22 Janvier 2026",
+      "intro": "Chez Puro, votre vie privée est notre priorité absolue. Cette politique décrit comment vos données sont traitées et comment nous protégeons votre vie privée lors de l'utilisation de notre application.",
+      "sections": {
+        "localData": {
+          "title": "1. Stockage des données sur l'appareil",
+          "content": "Vos préférences alimentaires, filtres et choix personnels sont stockés exclusivement sur votre appareil local. Ces données ne sont jamais transmises à nos serveurs ni stockées par nous."
+        },
+        "processedData": {
+          "title": "2. Données traitées et finalité",
+          "content": "Pour fournir nos services, un traitement limité des données a lieu :",
+          "items": [
+            "Authentification : Informations fournies pour assurer un accès sécurisé à votre compte.",
+            "Signalement de produit : Les images envoyées pour les rapports de produits manquants sont traitées temporairement uniquement pour l'intégration à la base de données et sont supprimées par la suite.",
+            "Analyses : Des données d'utilisation anonymes peuvent être collectées pour améliorer les performances de l'application et résoudre les problèmes techniques."
+          ]
+        },
+        "thirdParty": {
+          "title": "3. Infrastructure et sécurité des données",
+          "content": "Nous ne maintenons pas de serveurs physiques ; tous les services d'infrastructure sont fournis par des prestataires de services cloud mondiaux. Vos données sont protégées par des méthodes de cryptage standard."
+        }
+      }
     },
-    "rights": "© 2026 Glutensizim. Tous droits réservés."
+    "terms": {
+      "title": "Conditions d'Utilisation",
+      "lastUpdated": "22 Janvier 2026",
+      "disclaimer": {
+        "title": "Avertissement médical important",
+        "content": "Les données fournies par Puro sont à titre informatif uniquement. Notre application n'est pas un outil de diagnostic ou de consultation médicale. Étant donné que les ingrédients des produits peuvent changer, vous devez toujours vérifier les informations sur l'emballage physique du produit en cas de risque critique pour la santé."
+      },
+      "usage": {
+        "title": "Conditions générales",
+        "content": "Les utilisateurs sont seuls responsables de l'exactitude des données qu'ils signalent et des actions entreprises sur la base des informations reçues via l'application. Puro ne peut être tenu responsable d'éventuelles erreurs dans la base de données."
+      }
+    },
+    "cookies": {
+      "title": "Politique relative aux cookies et au stockage local",
+      "content": "Puro utilise uniquement des méthodes techniques essentielles et le stockage local de votre appareil pour maintenir votre session active et mémoriser vos préférences linguistiques. Nous n'utilisons pas de cookies de suivi à des fins publicitaires."
+    }
   }
 }

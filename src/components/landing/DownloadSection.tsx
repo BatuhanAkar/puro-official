@@ -40,14 +40,6 @@ export default function DownloadSection() {
           {/* App Store / Play Store Butonları */}
           <div className="flex flex-col sm:flex-row gap-4 justify-center mb-12">
             <button className="group flex items-center justify-center space-x-3 px-8 py-4 bg-white text-gray-900 rounded-2xl hover:shadow-2xl hover:scale-105 transition-all font-semibold">
-              <Apple size={28} />
-              <div className="text-left">
-                <div className="text-xs text-gray-500">Download on the</div>
-                <div className="text-lg font-bold">App Store</div>
-              </div>
-            </button>
-
-            <button className="group flex items-center justify-center space-x-3 px-8 py-4 bg-white text-gray-900 rounded-2xl hover:shadow-2xl hover:scale-105 transition-all font-semibold">
               <Smartphone size={28} />
               <div className="text-left">
                 <div className="text-xs text-gray-500">Get it on</div>
