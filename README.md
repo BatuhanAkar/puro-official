@@ -1,36 +1,38 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# PURO: Barcode Scanner & Food Analysis — Landing Page
 
-## Getting Started
+This repository contains the official landing page for the PURO ecosystem, a platform designed to assist individuals with celiac disease or gluten sensitivities.
 
-First, run the development server:
+This website serves as the public showcase for the project, highlighting the mobile application's core features and redirecting users to the main production environment: the PURO Web Application.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Ecosystem Links
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+To explore the production environments and the core application source code, please use the links below:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+* **Production Live Site:** [puro-official.vercel.app](https://puro-official.vercel.app)
+* **Google Play Store:** [PURO - Mobile App](https://play.google.com/store/apps/details?id=com.batuscode.glutensizim)
+* **Core Web Application :** [PURO - Web Application](https://puroweb.vercel.app)
+* **Android Application Repo :** [Android App Repo](https://github.com/BatuhanAkar/puro-android)
+* **Core Web Application Repo :** [Core Web App Repo](https://github.com/BatuhanAkar/puro-web)
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## Tech Stack
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+The landing page is built with a focus on SEO, structural performance, and internationalization:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+* **Framework:** Next.js (App Router)
+* **Internationalization:** `next-intl` for comprehensive multi-lingual support
+* **Styling:** Tailwind CSS
+* **Hosting:** Vercel
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## Repository Purpose
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This specific repository is strictly the frontend vitrine (marketing layer) of the platform. It details the product identity and the barcode scanning capabilities. 
+
+If you want to review the core logic—including Firebase Authentication, security configurations (App Check & reCAPTCHA v3 verification), and the multi-tenant SaaS architecture—please head over to the **Web Application** repository linked in the ecosystem section above.
+
+---
