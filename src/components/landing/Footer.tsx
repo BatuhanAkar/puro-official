@@ -19,7 +19,7 @@ export default function Footer() {
             <div className="flex items-center space-x-3 mb-4">
               <div className="w-10 h-10 md:w-12 md:h-12 bg-gradient-to-br from-gluten-free-green to-gluten-free-green-dark rounded-2xl flex items-center justify-center shadow-lg">
                 <Image
-                  src="/apple-touch-icon.png" // Public klasöründeki logonun adı
+                  src="/apple-icon.png" // Public klasöründeki logonun adı
                   alt="PURO Logo"
                   width={48}
                   height={48}

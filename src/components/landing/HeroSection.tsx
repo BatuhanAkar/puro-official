@@ -119,7 +119,7 @@ export default function HeroSection() {
                     <div className="px-6 py-4 flex items-center justify-between">
                       <div className="flex items-center gap-2">
                         <div className="w-10 h-10 rounded-xl bg-white shadow-sm flex items-center justify-center p-1 border border-gray-100">
-                          <Image src="/apple-touch-icon.png" alt="Logo" width={32} height={32} />
+                          <Image src="/apple-icon.png" alt="Logo" width={32} height={32} />
                         </div>
                         <div className="flex flex-col">
                           <span className="text-lg font-black text-gray-900 leading-none italic uppercase tracking-tighter">PURO</span>
